@@ -9,14 +9,11 @@ main:
   - title: "Publications"
     url: "#-publications"
 
+  - title: "Project Experience"
+    url: "#-project-experience"
+
   - title: "Honors and Awards"
     url: "#-honors-and-awards"
 
-  - title: "Patents"
-    url: "#-patents"
-
   - title: "Education"
     url: "#-education"
-
-  - title: "Internship Experience"
-    url: "#-internship-experience"
