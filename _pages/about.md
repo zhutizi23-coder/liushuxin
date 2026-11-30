@@ -51,10 +51,9 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 
 **Shuxin Liu**, Di Gao, Ou Wu
 
-**Keywords:** Knowledge Editing · Bilevel Optimization · Structured Gradient Surrogate
+**Keywords:** Knowledge Editing · Bilevel Optimization · Meta-Learning
 
-- **Key Innovation:** Breaks the upstream–downstream disconnect in locate-then-edit methods by formulating editing as **bilevel optimization** and introducing a **structured gradient surrogate** for virtual lookahead feedback, replacing association-blind uniform regularization with request-adaptive updates.
-- **Impact:** Improves ZsRE generalization on GPT2-XL by **+7.61 pp** over AlphaEdit, aligns positively with true hypergradients on **96%** of edits, and preserves general capabilities across **3,000 sequential edits**.
+- Proposed **MetaKE**, a bilevel meta-learning framework for locate-then-edit knowledge editing that bridges upstream representation optimization and downstream constrained parameter updates via a structured gradient surrogate with virtual lookahead feedback, replacing association-blind uniform regularization with request-adaptive editing.
 
 </div>
 </div>
@@ -72,10 +71,9 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 
 **Shuxin Liu**<sup>*</sup>, Jianhao Zhang<sup>*</sup>
 
-**Keywords:** Knowledge Editing · Causal Tracing · Constrained Quadratic Optimization
+**Keywords:** Knowledge Editing · Causal Tracing · Adaptive Allocation
 
-- **Key Innovation:** Generalizes the fixed-layer LSAE paradigm into **LWAE (Locate–Weight–Assign–Edit)**, using **causal tracing** to quantify layer-wise causal efficacy and solving **constrained quadratic optimization** with a generalized error bound to suppress recursive error accumulation.
-- **Impact:** Achieves consistent SOTA gains on GPT2-XL, GPT-J, and LLaMA3, boosting GPT2-XL CounterFact specificity by **+9.97%** over AlphaEdit while maintaining general capabilities over **3,000 sequential edits**.
+- Proposed **CAKE**, a causal-guided multi-layer editing framework extending LSAE to **Locate–Weight–Assign–Edit (LWAE)**, which estimates layer-wise causal efficacy via causal tracing and formulates adaptive residual allocation as constrained quadratic optimization with generalized error bounds to mitigate recursive error accumulation.
 
 </div>
 </div>
@@ -93,10 +91,9 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 
 **Shuxin Liu**<sup>*</sup>, Qing Liu<sup>*</sup>, Yi Du, Ou Wu
 
-**Keywords:** KV Cache Compression · Coverage Calibration · Evicted-Mass Compensation
+**Keywords:** KV Cache Compression · Coverage Calibration · Long-Context Inference
 
-- **Key Innovation:** Unifies previously decoupled state retention and eviction compensation via **exact eviction-error decomposition**, distilling query utility and set-level coverage into **one unified distribution** that jointly drives Top-B retention and evicted-mass conditional memory write-back with theoretical stability certificates.
-- **Impact:** Outperforms the strongest baselines on **RULER** by **+2.25 pp** on average (up to **+3.78 pp**) at **90%** compression across three backbones, and leads **LongBench** by **+2.30 pp** at **75%** compression.
+- Proposed **CORE**, a unified fixed-budget KV cache compression framework grounded in exact eviction-error decomposition, distilling query utility and set-level coverage into a single allocation distribution that jointly drives Top-B state retention and evicted-mass conditional memory write-back compensation.
 
 </div>
 </div>
@@ -114,10 +111,9 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 
 Haoben Huang<sup>*</sup>, **Shuxin Liu**<sup>*</sup>, Ou Wu, Di Gao
 
-**Keywords:** Knowledge Editing · Ripple Effects · Pressure-Aware Coordination
+**Keywords:** Knowledge Editing · Ripple Effects · Neighborhood Optimization
 
-- **Key Innovation:** Replaces isolated handling of positive propagation vs. negative perturbation with **dual-neighborhood joint optimization**, combining **Pressure-Aware Coordination (PAC)** with a **semantic pre-execution gate** to reject high-risk updates prior to parameter modification.
-- **Impact:** Delivers **+7.0%–30.9%** relative improvements in propagation and preservation on RippleEdits across Qwen2.5-1.5B-Instruct, GPT-J, and LLaMA3, while retaining **95.9%+** edit reliability.
+- Proposed **JNO**, a dual-neighborhood joint optimization framework for ripple-effect knowledge editing that couples editable-side propagation and preserved-side leakage via **Pressure-Aware Coordination (PAC)**, paired with a semantic pre-execution gate to reject high-risk updates.
 
 </div>
 </div>
