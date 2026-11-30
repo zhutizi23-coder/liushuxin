@@ -21,7 +21,7 @@ redirect_from:
 
 Hello! I am **Shuxin Liu (刘舒馨)**, a master's student in Artificial Intelligence at the **Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences (UCAS)**, under the supervision of Professor [Ou Wu](https://www.scholat.com/wuou). I received my bachelor's degree in Automation from **Hefei University of Technology (HFUT)**.
 
-My research interests include **LLM knowledge editing, knowledge updating, and inference optimization**, with a focus on meta-learning-driven editing, causal-guided multi-layer editing, ripple-effect neighborhood optimization, and coverage-calibrated KV cache compression. My work has been accepted at **NeurIPS** and **ACL**. I am also exploring how efficient memory and knowledge-updating mechanisms can empower reliable, continually evolving LLM and agentic systems.
+My research interests include **efficient LLM post-training, knowledge updating, and inference optimization**, with a focus on meta-learning-driven knowledge editing, causal-guided multi-layer editing, ripple-effect control, and coverage-calibrated KV cache compression. My work has been accepted at **NeurIPS** and **ACL**. I am also actively exploring **self-improving multimodal GUI agents**, reward modeling, and iterative training through multi-step interaction.
 
 **I am currently seeking LLM / Agent Algorithm Internship opportunities. Please feel free to contact me via email ([liushuxin25@mails.ucas.ac.cn](mailto:liushuxin25@mails.ucas.ac.cn)).**
 
@@ -53,7 +53,7 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 
 **Keywords:** Knowledge Editing · Bilevel Optimization · Meta-Learning
 
-- Proposed **MetaKE**, a bilevel meta-learning framework for locate-then-edit knowledge editing that bridges upstream representation optimization and downstream constrained parameter updates via a structured gradient surrogate with virtual lookahead feedback, replacing association-blind uniform regularization with request-adaptive editing.
+- Proposed **MetaKE**, a bilevel optimization framework for locate-then-edit knowledge editing that constructs a structured gradient surrogate from closed-form last-layer updates and injects downstream constraint feedback via virtual lookahead and feedback correction, enabling request-adaptive editing beyond uniform KL regularization.
 
 </div>
 </div>
@@ -67,13 +67,13 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 </div>
 <div class='paper-box-text' markdown="1">
 
-**[CAKE: Causal-Guided Adaptive Knowledge Editing for LLMs](https://aclanthology.org/2026.acl-long.918/) (<span style="color: #d93025; font-weight: bold;">CCF-A</span>, Co-first Author)**
+**[CAKE: Causal-Guided Adaptive Knowledge Editing for LLMs](https://aclanthology.org/2026.acl-long.918/) (<span style="color: #d93025; font-weight: bold;">CCF-A</span>, First Author)**
 
-**Shuxin Liu**<sup>*</sup>, Jianhao Zhang<sup>*</sup>
+**Shuxin Liu**, Jianhao Zhang
 
-**Keywords:** Knowledge Editing · Causal Tracing · Adaptive Allocation
+**Keywords:** Knowledge Editing · Causal Tracing · Adaptive Residual Allocation
 
-- Proposed **CAKE**, a causal-guided multi-layer editing framework extending LSAE to **Locate–Weight–Assign–Edit (LWAE)**, which estimates layer-wise causal efficacy via causal tracing and formulates adaptive residual allocation as constrained quadratic optimization with generalized error bounds to mitigate recursive error accumulation.
+- Proposed **CAKE** and the **Locate–Weight–Assign–Edit (LWAE)** paradigm for multi-layer knowledge editing, which quantifies layer-wise importance via causal tracing, adaptively allocates cross-layer residuals through constrained quadratic optimization to suppress recursive error accumulation, and derives a generalized weight-shift error bound.
 
 </div>
 </div>
@@ -87,13 +87,13 @@ My research interests include **LLM knowledge editing, knowledge updating, and i
 </div>
 <div class='paper-box-text' markdown="1">
 
-**[One Distribution, Two Channels: Coverage-Calibrated KV Retention and Compensation](https://arxiv.org/abs/2610.02235) (Co-first Author)** [[Code]](https://github.com/zhutizi23-coder/CORE)
+**[One Distribution, Two Channels: Coverage-Calibrated KV Retention and Compensation](https://arxiv.org/abs/2610.02235) (First Author)** [[Code]](https://github.com/zhutizi23-coder/CORE)
 
-**Shuxin Liu**<sup>*</sup>, Qing Liu<sup>*</sup>, Yi Du, Ou Wu
+**Shuxin Liu**, Qing Liu, Yi Du, Ou Wu
 
 **Keywords:** KV Cache Compression · Coverage Calibration · Long-Context Inference
 
-- Proposed **CORE**, a unified fixed-budget KV cache compression framework grounded in exact eviction-error decomposition, distilling query utility and set-level coverage into a single allocation distribution that jointly drives Top-B state retention and evicted-mass conditional memory write-back compensation.
+- Proposed **CORE**, a fixed-budget KV cache compression framework that fuses query utility with log-determinant set coverage into a single allocation distribution, jointly driving Top-B KV retention and evicted-mass, conditional-weight latent memory write-back with pre-compensation error certificates and mass-preserving stability bounds.
 
 </div>
 </div>
@@ -113,7 +113,7 @@ Haoben Huang<sup>*</sup>, **Shuxin Liu**<sup>*</sup>, Ou Wu, Di Gao
 
 **Keywords:** Knowledge Editing · Ripple Effects · Neighborhood Optimization
 
-- Proposed **JNO**, a dual-neighborhood joint optimization framework for ripple-effect knowledge editing that couples editable-side propagation and preserved-side leakage via **Pressure-Aware Coordination (PAC)**, paired with a semantic pre-execution gate to reject high-risk updates.
+- Proposed **JNO**, a dual-neighborhood joint optimization framework for ripple-effect knowledge editing that constructs editable and preserved neighborhoods, jointly optimizes target representations via **Pressure-Aware Coordination (PAC)** across cooperative and leakage pressures, and deploys a semantic pre-execution gate to reject high-risk updates.
 
 </div>
 </div>
@@ -126,9 +126,11 @@ Haoben Huang<sup>*</sup>, **Shuxin Liu**<sup>*</sup>, Ou Wu, Di Gao
 
 # 💻 Project Experience
 
-- *2025.06 – 2025.09*, **Multimodal Knowledge Graph and Link Reasoning for Intelligence Events**, *Institute of Automation, Chinese Academy of Sciences (CASIA)*.
-  - Unified multimodal representations via contrastive learning with class weighting to mitigate modality imbalance and noise, achieving **84%** unified representation accuracy.
-  - Textualized key knowledge graph paths and combined LLM reasoning with custom rules for KG link prediction and completion, reaching **86%** link reasoning accuracy.
+- *2026.11 – Present*, **Self-Improvement and Iterative Training for Multimodal Mobile GUI Agents**, *Independent Research Project*.
+  - **Overview:** Reproduced the **UI-Genie** self-improvement pipeline for mobile GUI agents to address multi-step action verification and scalable high-quality trajectory generation.
+  - **Reward Modeling:** Built an image–text interleaved reward model (**UI-Genie-RM**) on **Qwen2.5-VL-7B** unifying action-level and task-level rewards, trained with action-type/coordinate/semantic checks, trajectory truncation, cross-task substitution, and hard-negative mining.
+  - **Reward-Guided Exploration & Co-Evolution:** Sampled 10 candidate actions per step and retained Top-5 paths by cumulative RM reward with terminal verification; expanded agent training data with verified trajectories and sampled 5 continuation rollouts from failed intermediate states to iteratively update the RM across 3 curriculum SFT rounds.
+  - **Evaluation:** Evaluated task success rate, action-type accuracy, and grounding accuracy on **AndroidControl**, alongside step-level and task-level F1 for the reward model.
 
 # 🏅 Honors and Awards
 
