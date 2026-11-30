@@ -19,18 +19,20 @@ redirect_from:
 
 # 👋🏻 Welcome!
 
-Hello! I am **Shuxin Liu (刘舒馨)**, a master's student in Artificial Intelligence at the **Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences (UCAS)**, under the supervision of Professor [Ou Wu](https://www.scholat.com/wuou). I received my bachelor's degree in Automation from the **Hefei University of Technology (HFUT)** in 2025.
+Hello! I am **Shuxin Liu (刘舒馨)**, a master's student in Artificial Intelligence at the **Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences (UCAS)**, under the supervision of Professor [Ou Wu](https://www.scholat.com/wuou). I received my bachelor's degree in Automation from **Hefei University of Technology (HFUT)**.
 
-My research interests focus on **Large Language Model (LLM) Knowledge Editing, Knowledge Updating, and Inference Optimization (KV Cache Compression)**. My work has been accepted at top-tier conferences including **NeurIPS** and **ACL**.
+My research interests include **LLM knowledge editing, knowledge updating, and inference optimization**, with a focus on meta-learning-driven editing, causal-guided multi-layer editing, ripple-effect neighborhood optimization, and coverage-calibrated KV cache compression. My work has been accepted at **NeurIPS** and **ACL**. I am also exploring how efficient memory and knowledge-updating mechanisms can empower reliable, continually evolving LLM and agentic systems.
 
 **I am currently seeking LLM / Agent Algorithm Internship opportunities. Please feel free to contact me via email ([liushuxin25@mails.ucas.ac.cn](mailto:liushuxin25@mails.ucas.ac.cn)).**
 
 # 🔥 News
 
-- *2026.09*: 🎉 One paper (**MetaKE**) accepted at **NeurIPS 2026**! *(Meta-Learning for Knowledge Editing)*
-- *2026.04*: 🎉 One paper (**CAKE**) accepted at **ACL 2026** (Main Conference, Long Paper)! *(Causal-Guided Adaptive Knowledge Editing)*
-- *2025.09*: 🎓 Began my M.S. studies in Artificial Intelligence at **HIAS, UCAS** (recommended admission).
-- *2025.06*: 🎓 Graduated from **Hefei University of Technology** with a B.Eng. in Automation, and joined **CASIA** for a research project on multimodal knowledge graphs.
+- *2026.09*: 🏅 Received the **First-Class Scholarship** at the University of Chinese Academy of Sciences (UCAS).
+- *2026.09*: 🎉 One paper (**MetaKE**) accepted at **NeurIPS 2026**. *(Bilevel Meta-Learning for Knowledge Editing)*
+- *2026.04*: 🎉 One paper (**CAKE**) accepted at **ACL 2026** (Main Conference, Long Paper). *(Causal-Guided Adaptive Knowledge Editing)*
+- *2025.09*: 🎓 Began my M.S. studies in Artificial Intelligence at the **HIAS, UCAS**.
+- *2025.06*: 🎓 Graduated from **Hefei University of Technology** with a B.Eng. in Automation.
+- *2024.09*: 🎉 Received a recommendation-based admission to the **HIAS, UCAS**, to pursue graduate study under Prof. Ou Wu.
 
 # 📝 Publications
 
@@ -49,10 +51,10 @@ My research interests focus on **Large Language Model (LLM) Knowledge Editing, K
 
 **Shuxin Liu**, Di Gao, Ou Wu
 
-**Keywords:** Knowledge Editing · Bilevel Optimization · Meta-Learning
+**Keywords:** Knowledge Editing · Bilevel Optimization · Structured Gradient Surrogate
 
-- Formulated locate-then-edit knowledge editing as bilevel optimization and introduced **MetaKE** with a structured gradient surrogate to bridge upstream representation optimization and downstream constrained parameter updates.
-- Achieved a **+7.61 pp** generalization gain over AlphaEdit on GPT2-XL (ZsRE), aligned positively with true hypergradients on **96%** of edits, and preserved general capabilities over **3,000 sequential edits**.
+- **Key Innovation:** Breaks the upstream–downstream disconnect in locate-then-edit methods by formulating editing as **bilevel optimization** and introducing a **structured gradient surrogate** for virtual lookahead feedback, replacing association-blind uniform regularization with request-adaptive updates.
+- **Impact:** Improves ZsRE generalization on GPT2-XL by **+7.61 pp** over AlphaEdit, aligns positively with true hypergradients on **96%** of edits, and preserves general capabilities across **3,000 sequential edits**.
 
 </div>
 </div>
@@ -70,10 +72,10 @@ My research interests focus on **Large Language Model (LLM) Knowledge Editing, K
 
 **Shuxin Liu**<sup>*</sup>, Jianhao Zhang<sup>*</sup>
 
-**Keywords:** Knowledge Editing · Causal Tracing · Adaptive Residual Allocation
+**Keywords:** Knowledge Editing · Causal Tracing · Constrained Quadratic Optimization
 
-- Extended Locate–Select–Assign–Edit (LSAE) to **Locate–Weight–Assign–Edit (LWAE)** by estimating layer importance via causal tracing and formulating adaptive residual allocation as constrained quadratic optimization to mitigate recursive error accumulation.
-- Achieved consistent gains across GPT2-XL, GPT-J, and LLaMA3 on CounterFact and ZsRE, improving GPT2-XL CounterFact specificity by **+9.97%** relative to AlphaEdit while preserving general capabilities over **3,000 sequential edits**.
+- **Key Innovation:** Generalizes the fixed-layer LSAE paradigm into **LWAE (Locate–Weight–Assign–Edit)**, using **causal tracing** to quantify layer-wise causal efficacy and solving **constrained quadratic optimization** with a generalized error bound to suppress recursive error accumulation.
+- **Impact:** Achieves consistent SOTA gains on GPT2-XL, GPT-J, and LLaMA3, boosting GPT2-XL CounterFact specificity by **+9.97%** over AlphaEdit while maintaining general capabilities over **3,000 sequential edits**.
 
 </div>
 </div>
@@ -91,10 +93,10 @@ My research interests focus on **Large Language Model (LLM) Knowledge Editing, K
 
 **Shuxin Liu**<sup>*</sup>, Qing Liu<sup>*</sup>, Yi Du, Ou Wu
 
-**Keywords:** KV Cache Compression · Long-Context Inference · Coverage Calibration
+**Keywords:** KV Cache Compression · Coverage Calibration · Evicted-Mass Compensation
 
-- Proposed **CORE**, which distills query utility and set-level coverage into a single allocation distribution that jointly drives Top-B state retention and evicted-mass memory write-back compensation under fixed memory budgets.
-- Outperformed the strongest baselines on **RULER** by **+2.25 pp** on average (up to **+3.78 pp**) at 90% compression across three backbones, and led **LongBench** by **+2.30 pp** at 75% compression.
+- **Key Innovation:** Unifies previously decoupled state retention and eviction compensation via **exact eviction-error decomposition**, distilling query utility and set-level coverage into **one unified distribution** that jointly drives Top-B retention and evicted-mass conditional memory write-back with theoretical stability certificates.
+- **Impact:** Outperforms the strongest baselines on **RULER** by **+2.25 pp** on average (up to **+3.78 pp**) at **90%** compression across three backbones, and leads **LongBench** by **+2.30 pp** at **75%** compression.
 
 </div>
 </div>
@@ -112,13 +114,19 @@ My research interests focus on **Large Language Model (LLM) Knowledge Editing, K
 
 Haoben Huang<sup>*</sup>, **Shuxin Liu**<sup>*</sup>, Ou Wu, Di Gao
 
-**Keywords:** Knowledge Editing · Ripple Effects · Neighborhood Optimization
+**Keywords:** Knowledge Editing · Ripple Effects · Pressure-Aware Coordination
 
-- Proposed **JNO**, jointly modeling editable-side propagation and preserved-side leakage via Pressure-Aware Coordination (PAC) and a semantic pre-execution gate to reject high-risk updates.
-- Delivered **+7.0%–30.9%** relative improvements on propagation and preservation metrics over the strongest baselines on RippleEdits across Qwen2.5-1.5B-Instruct, GPT-J, and LLaMA3, while maintaining **95.9%+** edit reliability.
+- **Key Innovation:** Replaces isolated handling of positive propagation vs. negative perturbation with **dual-neighborhood joint optimization**, combining **Pressure-Aware Coordination (PAC)** with a **semantic pre-execution gate** to reject high-risk updates prior to parameter modification.
+- **Impact:** Delivers **+7.0%–30.9%** relative improvements in propagation and preservation on RippleEdits across Qwen2.5-1.5B-Instruct, GPT-J, and LLaMA3, while retaining **95.9%+** edit reliability.
 
 </div>
 </div>
+
+# 📝 Patents
+
+- **A Lightweight LLM Inference Method, System, and Medium Based on Dictionary-level Token Masking**, <span style="color: #d93025; font-weight: bold;">Invention Patent Application (Accepted)</span>, P.R. China Patent Application No. 202610607888.8 (2026.05).
+
+  Ou Wu, **Shuxin Liu**, Xinrui Chen, Yi Du
 
 # 💻 Project Experience
 
@@ -128,7 +136,10 @@ Haoben Huang<sup>*</sup>, **Shuxin Liu**<sup>*</sup>, Ou Wu, Di Gao
 
 # 🏅 Honors and Awards
 
-- First-Class Scholarship (一等奖学金).
+- *2026.09*, First-Class Scholarship, University of Chinese Academy of Sciences (UCAS).
+- *2024.09*, First-Class Scholarship, Hefei University of Technology (HFUT).
+- *2023.09*, Second-Class Scholarship, Hefei University of Technology (HFUT).
+- *2022.09*, Third-Class Scholarship, Hefei University of Technology (HFUT).
 
 # 📖 Education
 
