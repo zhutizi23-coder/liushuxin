@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Shuxin Liu (刘舒馨)"
-description              : "Research interests include Efficient LLM Post-Training, Knowledge Updating, Inference Optimization, and Multimodal GUI Agents."
+description              : "Research interests include Efficient LLM Post-Training, Knowledge Updating, and Inference Optimization."
 repository               : "zhutizi23-coder/liushuxin"
 google_scholar_stats_use_cdn : true
 
