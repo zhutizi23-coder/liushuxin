@@ -48,52 +48,64 @@
     flex-wrap: wrap;
     border-bottom: 1px #efefef solid;
     padding: 2em 0 2em 0;
-    
 
-    .paper-box-image{
+    .paper-box-image {
         justify-content: center;
         display: flex;
         width: 100%;
         order: 2;
+
+        > div {
+            position: relative;
+            width: 100%;
+        }
+
         img {
-            max-width: 400px;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            display: block;
             box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
+            border-radius: 4px;
+            object-fit: contain;
         }
     }
-    
-    .paper-box-text{
+
+    .paper-box-text {
+        width: 100%;
         max-width: 100%;
         order: 1;
     }
-    
+
     @include breakpoint($medium) {
-        .paper-box-image{
-            justify-content: left;
-            min-width: 200px;
-            max-width: 40%;
+        flex-wrap: nowrap;
+        align-items: center;
+
+        .paper-box-image {
+            justify-content: center;
+            flex: 0 0 46%;
+            max-width: 46%;
+            min-width: 260px;
             order: 1;
         }
-        
-        .paper-box-text{
+
+        .paper-box-text {
             justify-content: left;
-            padding-left: 2em;
-            max-width: 60%;
+            flex: 0 0 54%;
+            max-width: 54%;
+            padding-left: 1.8em;
             order: 2;
         }
-
     }
-
-
 }
 
 $scroll_offset : 2em;
-h1:before, .anchor:before { 
-    content: ''; 
-    display: block; 
-    position: relative; 
-    width: 0; 
-    height: $scroll_offset; 
+h1:before, .anchor:before {
+    content: '';
+    display: block;
+    position: relative;
+    width: 0;
+    height: $scroll_offset;
     margin-top: -$scroll_offset;
 }
 
@@ -101,6 +113,9 @@ h1:before, .anchor:before {
     padding-left: 1rem;
     padding-right: 1rem;
     position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
     margin-top: .5em;
     margin-left: -.5em;
     color: white;
