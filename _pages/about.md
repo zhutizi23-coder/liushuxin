@@ -47,7 +47,7 @@ My research interests include **efficient LLM post-training, knowledge updating,
 
 **[MetaKE: Meta-Learning for Knowledge Editing Toward a Better Accuracy-Editability Trade-off](https://neurips.cc/virtual/2026/loc/sydney/poster/149932) (<span style="color: #d93025; font-weight: bold;">CCF-A</span>, First Author)** [[Code]](https://github.com/zhutizi23-coder/MetaKE)
 
-**Shuxin Liu**, Di Gao, Ou Wu
+**Shuxin Liu**, Di Gao, Ou Wu<sup>*</sup>
 
 **Keywords:** Knowledge Editing · Bilevel Optimization · Meta-Learning
 
@@ -87,7 +87,7 @@ My research interests include **efficient LLM post-training, knowledge updating,
 
 **[One Distribution, Two Channels: Coverage-Calibrated KV Retention and Compensation](https://arxiv.org/abs/2610.02235) (First Author)** [[Code]](https://github.com/zhutizi23-coder/CORE)
 
-**Shuxin Liu**, Qing Liu, Yi Du, Ou Wu
+**Shuxin Liu**, Qing Liu, Yi Du, Ou Wu<sup>*</sup>
 
 **Keywords:** KV Cache Compression · Coverage Calibration · Long-Context Inference
 
@@ -107,7 +107,7 @@ My research interests include **efficient LLM post-training, knowledge updating,
 
 **[Revisiting Ripple Effects in Knowledge Editing through Pressure-Aware Joint Neighborhood Optimization](https://arxiv.org/abs/2606.01610) (Co-first Author)**
 
-Haoben Huang<sup>*</sup>, **Shuxin Liu**<sup>*</sup>, Ou Wu, Di Gao
+Haoben Huang<sup>‡</sup>, **Shuxin Liu**<sup>‡</sup>, Ou Wu, Di Gao
 
 **Keywords:** Knowledge Editing · Ripple Effects · Neighborhood Optimization
 
