@@ -36,8 +36,6 @@ My research interests include **efficient LLM post-training, knowledge updating,
 
 # 📝 Publications
 
-*(* denotes equal contribution.)*
-
 <div class='paper-box'>
 <div class='paper-box-image'>
 <div>
