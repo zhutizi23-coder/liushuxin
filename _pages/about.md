@@ -78,17 +78,15 @@ My research interests include **efficient LLM post-training, knowledge updating,
 </div>
 
 <div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICLR 2027</div>
-      <img src='images/core.png' alt="CORE framework" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
+<div class='paper-box-image'>
+<div>
+<div class="badge">ICLR 2027</div>
+<img src='images/core.png' alt="CORE framework" width="100%">
+</div>
+</div>
+<div class='paper-box-text' markdown="1">
 
-**[One Distribution, Two Channels: Coverage-Calibrated KV Retention and Compensation](https://arxiv.org/abs/2610.02235) (<span style="color: #d93025; font-weight: bold;">CCF-A</span>, First Author)**
-
-[[Code]](https://github.com/zhutizi23-coder/CORE)
+**[One Distribution, Two Channels: Coverage-Calibrated KV Retention and Compensation](https://arxiv.org/abs/2610.02235) (<span style="color: #d93025; font-weight: bold;">CCF-A</span>, First Author)** [[Code]](https://github.com/zhutizi23-coder/CORE)
 
 **Shuxin Liu**, Qing Liu, Yi Du, Ou Wu<sup>*</sup>
 
@@ -97,7 +95,7 @@ My research interests include **efficient LLM post-training, knowledge updating,
 - Proposed **CORE**, a fixed-budget KV cache compression framework that integrates query utility and log-determinant set coverage into a unified allocation distribution, jointly guiding Top-B KV retention and latent memory compensation.
 - Derived a four-term pre-compensation error certificate and a mass-preserving write stability bound. Achieved average gains of **2.25 points** on RULER at 90% KV eviction and **2.30 points** on LongBench at 75% KV eviction over the strongest baselines.
 
-  </div>
+</div>
 </div>
 
 <div class='paper-box'>
