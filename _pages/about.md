@@ -93,7 +93,6 @@ My research interests include **efficient LLM post-training, knowledge updating,
 **Keywords:** KV Cache Compression · Coverage Calibration · Long-Context Inference
 
 - Proposed **CORE**, a fixed-budget KV cache compression framework that integrates query utility and log-determinant set coverage into a unified allocation distribution, jointly guiding Top-B KV retention and latent memory compensation.
-- Derived a four-term pre-compensation error certificate and a mass-preserving write stability bound. Achieved average gains of **2.25 points** on RULER at 90% KV eviction and **2.30 points** on LongBench at 75% KV eviction over the strongest baselines.
 
 </div>
 </div>
